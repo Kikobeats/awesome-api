@@ -78,6 +78,7 @@
 
 ### Querying
 
+* [BestJSON jq Playground](https://bestjson.com/jq-playground) – Run jq filters on JSON response samples locally in the browser without an account.
 * [Bruno](https://github.com/usebruno/bruno) - Opensource IDE for exploring and testing APIs.
 * [httpie](https://github.com/jkbrzt/httpie) – Command line HTTP client, far more dev-friendly than `curl`.
 * [Insomina](https://insomnia.rest/) – A Fancy HTTP REST Client.
