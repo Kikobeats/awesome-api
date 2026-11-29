@@ -71,6 +71,7 @@
 
 * [Awesome APIs Directory](https://github.com/Abhishaker17/Awesome-APIs) – A public list of APIs from round the web.
 * [public apis](https://github.com/toddmotto/public-apis) – A collective list of public JSON APIs for use in web development.
+* [Web Data APIs](https://github.com/luzivaltic/web-data-apis) – 20 hosted scraping APIs (hotels, social, marketplaces, jobs) with prices, 100 free calls a month and a runnable request per API.
 
 ### Directory
 
