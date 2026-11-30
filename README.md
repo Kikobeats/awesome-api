@@ -39,6 +39,7 @@
 * [Guide on API authentication and authorization](https://www.moesif.com/blog/technical/restful-apis/Authorization-on-RESTful-APIs/).
 * [JWT Draft in IETF](https://tools.ietf.org/html/draft-ietf-oauth-json-web-token).
 * [JWT.io](http://jwt.io/).
+* [JWT Secret Key Generator](https://jwtsecretkeygenerator.org/) - Free, browser-only generator for HS256/HS384/HS512 HMAC signing secrets; shows the RFC 7518 section 3.2 minimum length in bytes next to Hex/Base64/Base64URL output from the same CSPRNG bytes. No signup, keys never leave the browser.
 * [Using JSON Web Tokens as API Keys](https://auth0.com/blog/2014/12/02/using-json-web-tokens-as-api-keys/).
 
 ## Caching
