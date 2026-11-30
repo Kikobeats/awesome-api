@@ -71,6 +71,7 @@
 
 * [Awesome APIs Directory](https://github.com/Abhishaker17/Awesome-APIs) – A public list of APIs from round the web.
 * [public apis](https://github.com/toddmotto/public-apis) – A collective list of public JSON APIs for use in web development.
+* [Destiny Public OpenAPI 3.1.0](https://nandai.org/.well-known/openapi.json) – Zero-auth JSON discovery API (with companion [agents.json](https://nandai.org/.well-known/agents.json)) covering Apple Silicon benchmarks, Technical SEO/AEO audits, and attributed market feeds.
 
 ### Directory
 
