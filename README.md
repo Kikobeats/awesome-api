@@ -82,6 +82,7 @@
 * [httpie](https://github.com/jkbrzt/httpie) – Command line HTTP client, far more dev-friendly than `curl`.
 * [Insomina](https://insomnia.rest/) – A Fancy HTTP REST Client.
 * [jq](https://github.com/stedolan/jq) – Command line JSON processor, to use in combination with a command-line HTTP client like cURL.
+* [REST API Client](https://marketplace.visualstudio.com/items?itemName=puzaricloud.rest-api-client-local) – Test REST and GraphQL APIs inside VS Code, with collections stored as JSON files in your repo and no sign-in. Free, Pro optional.
 * [resty](https://github.com/micha/resty) – Little command line REST client that you can use in pipelines (bash or zsh).
 
 ### Mocking
