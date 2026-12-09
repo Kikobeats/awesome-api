@@ -48,7 +48,7 @@
 
 ## Security
 
-- [OLEG x402 Audit Tools](https://x402.fored.id/) - Zero-API-key HTTP 402 (Base USDC) API & remote MCP server (`https://x402.fored.id/mcp`, 80 endpoints / 155 MCP tools) for automated OpenAPI, TLS/DNS, CORS, JWT, webhook & supply-chain security audits ([24h express human audit](https://fored.id/audit)).
+- [OLEG x402 Audit Tools](https://x402.fored.id/llms.txt) - Zero-API-key HTTP 402 (Base USDC) API & remote MCP server (`https://x402.fored.id/mcp`, 80 endpoints / 155 MCP tools) for automated OpenAPI, TLS/DNS, CORS, JWT, webhook & supply-chain security audits ([24h express human audit](https://fored.id/audit)).
 * [APISecurityBestPractices](https://github.com/GitGuardian/APISecurityBestPractices).
 * [Helmet, help secure Express/Connect apps with various HTTP headers](https://www.npmjs.com/package/helmet).
 * [Node.js Security Checklist](https://blog.risingstack.com/node-js-security-checklist/).
