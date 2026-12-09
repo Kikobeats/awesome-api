@@ -83,6 +83,7 @@
 * [Insomina](https://insomnia.rest/) – A Fancy HTTP REST Client.
 * [jq](https://github.com/stedolan/jq) – Command line JSON processor, to use in combination with a command-line HTTP client like cURL.
 * [resty](https://github.com/micha/resty) – Little command line REST client that you can use in pipelines (bash or zsh).
+* [hemmingway-bench](https://github.com/lukeckprobierts/hemmingway-bench) – Zero-dependency CLI for benchmarking OpenAI-compatible SSE APIs (TTFT, streaming latency, and tokens/sec).
 
 ### Mocking
 
