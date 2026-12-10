@@ -115,6 +115,7 @@
 
 * [Apitally](https://apitally.io) - Simple, privacy-focused API monitoring, analytics, and request logging.
 * [Moesif API Analytics](https://www.moesif.com/features/api-logs). Log and Understand API Traffic.
+* [Monoscope](https://github.com/monoscope-tech/monoscope) - Open-source API monitoring that logs full request and response payloads, for your own endpoints and the third-party APIs you call, next to logs and traces.
 * [morgan for expressjs](https://github.com/expressjs/morgan).
 * [PM2 by keymetrics](https://pm2.keymetrics.io).
 
