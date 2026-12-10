@@ -48,8 +48,8 @@
 
 ## Security
 
-* [FORED.ID Express API & Site Security Audit](https://fored.id/audit) — Free 10s live TLS, HTTP security headers & SEO scan plus instant full automated report and express API audit.
-* [OLEG x402 Security & OpenAPI Audit APIs](https://x402.fored.id) — 250+ pay-per-call Base USDC HTTP 402 APIs for OpenAPI 3.x linting, CORS/CSP/JWT/webhook/TLS auditing.
+* [FORED.ID Express API & Site Security Audit](https://fored.id/audit) — Free 10s live TLS, HTTP security headers & SEO mini-scan, with paid instant full automated reports and Express API audits.
+* [OLEG x402 Security & OpenAPI Audit APIs](https://x402.fored.id/openapi.json) — 330+ pay-per-call Base & Polygon USDC HTTP 402 APIs for OpenAPI 3.x linting, CORS/CSP/JWT/webhook/TLS auditing.
 
 * [APISecurityBestPractices](https://github.com/GitGuardian/APISecurityBestPractices).
 * [Helmet, help secure Express/Connect apps with various HTTP headers](https://www.npmjs.com/package/helmet).
