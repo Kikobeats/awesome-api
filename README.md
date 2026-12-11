@@ -135,6 +135,7 @@
 > Used it to improve your workflow
 
 * [async-ratelimiter](https://github.com/microlinkhq/async-ratelimiter) – Rate limit made simple, easy, async, backed in Redis.
+* [RateLock](https://github.com/saoudi-h/ratelock) – Rate limiting for Node.js, Bun, and Edge runtimes with one check() API across local, Redis, Upstash, and PostgreSQL storage.
 * [hashids](https://github.com/niieani/hashids.js) – A small JavaScript library to generate YouTube-like ids from numbers.
 * [typeid-js](https://github.com/jetify-com/typeid-js) – Type-safe, K-sortable, and globally unique identifiers inspired by Stripe IDs
 
