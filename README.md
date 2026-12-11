@@ -83,6 +83,7 @@
 * [Insomina](https://insomnia.rest/) – A Fancy HTTP REST Client.
 * [jq](https://github.com/stedolan/jq) – Command line JSON processor, to use in combination with a command-line HTTP client like cURL.
 * [resty](https://github.com/micha/resty) – Little command line REST client that you can use in pipelines (bash or zsh).
+* [Voiden](https://github.com/VoidenHQ/voiden) – Offline, open-source API client that keeps requests as plain-text files in Git.
 
 ### Mocking
 
