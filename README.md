@@ -48,6 +48,8 @@
 
 ## Security
 
+- [money-agent-guard-api](https://rapidapi.com/MahmoudE/api/money-agent-guard-api) - AI Agent Security Firewall API for prompt injection detection, SSRF validation, and secret redaction.
+
 * [APISecurityBestPractices](https://github.com/GitGuardian/APISecurityBestPractices).
 * [Helmet, help secure Express/Connect apps with various HTTP headers](https://www.npmjs.com/package/helmet).
 * [Node.js Security Checklist](https://blog.risingstack.com/node-js-security-checklist/).
