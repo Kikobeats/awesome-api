@@ -50,6 +50,7 @@
 
 * [APISecurityBestPractices](https://github.com/GitGuardian/APISecurityBestPractices).
 * [Helmet, help secure Express/Connect apps with various HTTP headers](https://www.npmjs.com/package/helmet).
+* [money-agent-guard-mcp](https://github.com/mheci/money-agent-guard-mcp) - Open-source AI agent and API security firewall for prompt-injection detection, SSRF URL validation, and secret redaction.
 * [Node.js Security Checklist](https://blog.risingstack.com/node-js-security-checklist/).
 
 ## Format
