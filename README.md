@@ -113,6 +113,7 @@
 
 ## Logging
 
+* [12happy](https://www.12hpy.com/) - Uptime monitoring for APIs and websites with status pages; a failure is confirmed from a second location before it alerts. Free plan with 50 monitors.
 * [Apitally](https://apitally.io) - Simple, privacy-focused API monitoring, analytics, and request logging.
 * [Moesif API Analytics](https://www.moesif.com/features/api-logs). Log and Understand API Traffic.
 * [morgan for expressjs](https://github.com/expressjs/morgan).
