@@ -91,6 +91,7 @@
 * [JSON Placeholder](http://jsonplaceholder.typicode.com/) – Free online REST service that you can use whenever you need some fake data.
 * [json-server](https://github.com/typicode/json-server) – Get a full fake REST API with zero coding in less than 30 seconds.
 * [MockServer](https://www.mock-server.com) - Mocking, debugging proxy and chaos engineering for HTTP, gRPC, GraphQL, LLM, MCP, Kafka, TCP and more; mock APIs, record/replay and inspect traffic, verify requests, and inject chaos. Docker, JAR, Helm.
+* [Phishnoo Sandbox](https://api.phishnoo.nl/docs/awesome-api/) - Free fake-data REST API and hosted MCP endpoint serving synthetic security awareness scores, campaigns and training progress for demos and testing.
 
 ### Response
 
