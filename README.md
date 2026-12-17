@@ -75,6 +75,7 @@
 ### Directory
 
 * [apis.io](http://apis.io) – API Search service to help discover APIs on the web.
+* [APISpec.org](https://apispec.org) – Independent directory of developer APIs with verified pricing, free tiers, rate limits, auth specs, and copy-paste curl/Python examples.
 
 ### Querying
 
