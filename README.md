@@ -95,6 +95,7 @@
 ### Response
 
 * [badssl](https://badssl.com) – Testing clients against bad SSL configs.
+* [Hookdeck Inspect](https://inspect.hookdeck.com) – Free, no-signup HTTP request and webhook inspection tool for viewing, debugging, and replaying payloads.
 * [httpbin](https://httpbin.org) – httpbin(1): HTTP Request & Response Service.
 
 ## Documentation
