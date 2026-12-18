@@ -153,6 +153,7 @@
 
 ### Open Source / Self-hosted
 
+* [ai-panel](https://github.com/ai-dashboad/ai-panel).
 * [API Umbrella](http://apiumbrella.io/).
 * [KrakenD](http://krakend.io).
 * [Mashape Kong](https://getkong.org/).
