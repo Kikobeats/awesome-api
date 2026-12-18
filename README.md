@@ -154,6 +154,7 @@
 ### Open Source / Self-hosted
 
 * [API Umbrella](http://apiumbrella.io/).
+* [Holosol IaaS](https://github.com/staccDOTsol/holosol-iaas).
 * [KrakenD](http://krakend.io).
 * [Mashape Kong](https://getkong.org/).
 * [Tyk](https://tyk.io/).
