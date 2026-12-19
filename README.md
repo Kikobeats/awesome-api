@@ -8,6 +8,7 @@
 
 > REST allows us to create services and applications that can be used by any device or client who understands HTTP.
 
+* [APIs for Beginners by IT Playbook](https://itplaybook.org/courses/apis-for-beginners/index.html) (paid course, chapter 1 free).
 * [Best Practices for Designing a Pragmatic RESTful API](http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api) [[spanish version](https://elbauldelprogramador.com/buenas-practicas-para-el-diseno-de-una-api-restful-pragmatica/)].
 * [gov.uk API technical and data standards](https://www.gov.uk/guidance/gds-api-technical-and-data-standards)
 * [Heroku API Reference](https://devcenter.heroku.com/articles/platform-api-reference).
