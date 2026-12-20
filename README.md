@@ -26,6 +26,7 @@
 
 * [HTTP Status code table in RESTAPITutorial](http://www.restapitutorial.com/httpstatuscodes.html).
 * [Status code definition in W3C](http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html).
+* [AI Error Codes Reference](https://github.com/suzhe-ai/ai-error-codes-reference) - Open-source reference and CC BY 4.0 JSON registry of 23 verified AI API, billing, rate-limit (429), and WAF 1020 error codes across OpenAI, Anthropic, Google Gemini, Stripe, Cursor, and Grok.
 
 ### Authentication
 
