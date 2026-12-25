@@ -137,6 +137,7 @@
 * [async-ratelimiter](https://github.com/microlinkhq/async-ratelimiter) – Rate limit made simple, easy, async, backed in Redis.
 * [hashids](https://github.com/niieani/hashids.js) – A small JavaScript library to generate YouTube-like ids from numbers.
 * [typeid-js](https://github.com/jetify-com/typeid-js) – Type-safe, K-sortable, and globally unique identifiers inspired by Stripe IDs
+* [nyxsynth-mcp](https://github.com/NyxSynth/nyxsynth-mcp) - Zero-dependency Python 3.12 HTTP 402 client SDK and MCP server with SQLite WAL spend-cap reservations and idempotent retry guards (MIT, PyPI v0.2.8).
 
 ## Frameworks
 
