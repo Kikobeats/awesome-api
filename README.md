@@ -70,6 +70,7 @@
 ### Curated list
 
 * [Awesome APIs Directory](https://github.com/Abhishaker17/Awesome-APIs) – A public list of APIs from round the web.
+* [Verified Free APIs](https://xwdeshenghuo.github.io/verified-free-apis/) – Directory of 60 free-tier API resources with liveness checks and evidence-linked no-phone / no-card signup fields. Open JSON data.
 * [public apis](https://github.com/toddmotto/public-apis) – A collective list of public JSON APIs for use in web development.
 
 ### Directory
