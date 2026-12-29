@@ -108,6 +108,7 @@
 ### Services
 
 * [GitBook](https://www.gitbook.com/).
+* [MySpec](https://myspec.dev?utm_source=github&utm_medium=pr&utm_campaign=github-kikobeats-awesome-api) - Collaborative API specification and documentation workspace with MCP access for coding agents.
 * [RapidAPI](https://docs.rapidapi.com/docs).
 * [Readme.io](https://readme.io/).
 
