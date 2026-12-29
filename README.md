@@ -87,6 +87,7 @@
 ### Mocking
 
 * [Beeceptor](https://beeceptor.com) - Beeceptor helps intercepting API calls and mocking them selectively. Creates an endpoint for wrapping original API and routes requests.
+* [Ctrl+Why](https://github.com/DhanushKenkiri/ctrlwhy) – Record the real requests of a Node.js API, replay them without its database, and see which git commit changed a response.
 * [FakeRest](https://github.com/marmelab/FakeRest) – Patch XMLHttpRequest to fake a REST API client-side.
 * [JSON Placeholder](http://jsonplaceholder.typicode.com/) – Free online REST service that you can use whenever you need some fake data.
 * [json-server](https://github.com/typicode/json-server) – Get a full fake REST API with zero coding in less than 30 seconds.
