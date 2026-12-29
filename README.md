@@ -82,6 +82,7 @@
 * [httpie](https://github.com/jkbrzt/httpie) – Command line HTTP client, far more dev-friendly than `curl`.
 * [Insomina](https://insomnia.rest/) – A Fancy HTTP REST Client.
 * [jq](https://github.com/stedolan/jq) – Command line JSON processor, to use in combination with a command-line HTTP client like cURL.
+* [Postman GPUI](https://github.com/847850277/postman-gpui) – Native Rust and GPUI HTTP client with a single-binary CLI and MCP server for Git-native HTTP and SQL end-to-end testing.
 * [resty](https://github.com/micha/resty) – Little command line REST client that you can use in pipelines (bash or zsh).
 
 ### Mocking
