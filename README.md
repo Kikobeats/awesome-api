@@ -50,6 +50,7 @@
 
 * [APISecurityBestPractices](https://github.com/GitGuardian/APISecurityBestPractices).
 * [Helmet, help secure Express/Connect apps with various HTTP headers](https://www.npmjs.com/package/helmet).
+* [HookGuard](https://github.com/NGrey9/hookguard) – Zero-dependency 7-scheme RFC 4231 webhook signature verifier, linear-time static handler security auditor (SARIF 2.1.0), and loopback replay/idempotency chaos runner.
 * [Node.js Security Checklist](https://blog.risingstack.com/node-js-security-checklist/).
 
 ## Format
