@@ -114,6 +114,7 @@
 ## Logging
 
 * [Apitally](https://apitally.io) - Simple, privacy-focused API monitoring, analytics, and request logging.
+* [LogBrew](https://logbrew.co) - API monitoring, request logging, distributed tracing, and error tracking with SDKs, an MCP server for AI coding agents, and a generous free tier.
 * [Moesif API Analytics](https://www.moesif.com/features/api-logs). Log and Understand API Traffic.
 * [morgan for expressjs](https://github.com/expressjs/morgan).
 * [PM2 by keymetrics](https://pm2.keymetrics.io).
